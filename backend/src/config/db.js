@@ -10,7 +10,9 @@ async function main() {
       socketTimeoutMS: 30000,
     })
 }
-
+function fun() {
+  return 1;
+}
 module.exports = main;
 
 
